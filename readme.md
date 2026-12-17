@@ -44,3 +44,13 @@ Continue
 ## Doorheen het eerste trim. heb je verschillende reeksen van oefeningen gekregen. Maak deze opnieuw
 
 Opgelet: Probeer ze EERST zelf uit te werken, vergelijk DAARNA wat AI maakt van de opgave.
+
+plaats teksens EERST de opgave in commentaar, eronder maak je de oplossing.
+
+https://github.com/hdktsaam/2627LussenJavascript
+
+https://github.com/hdktsaam/26275ADBLussen2
+
+https://github.com/hdktsaam/2627LussenJS 
+
+https://github.com/hdktsaam/2627ADBOverhoringLussen 
